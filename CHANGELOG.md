@@ -3,6 +3,19 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.6](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.6) — 2026-12-04
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable transitive deps for security audit ([`75be14c`](https://github.com/sorinirimies/pi-graphnav/commit/75be14c9f1271c6c7fda8f5ad829c2fa03a9a5c6))
+
+### 🔧 Build & CI
+
+- **deps:** Open an issue when the nightly fails; fix header comment ([`3c5fde0`](https://github.com/sorinirimies/pi-graphnav/commit/3c5fde061774ee67ec33b12a018d31633a0a0035))
+- **deps:** Move the nightly failure notice into scripts/ci/notify_failure.nu ([`06cc202`](https://github.com/sorinirimies/pi-graphnav/commit/06cc202a0da968a8787bca2d38ee327395becf83))
+- **deps:** Bump taiki-e/install-action from 2.88.1 to 2.90.11 (#7) ([`6830c01`](https://github.com/sorinirimies/pi-graphnav/commit/6830c01a7eb284c5629647645990ff1f407a6bbc))
+- **deps:** Bump Gitea workflow actions ([`10999ba`](https://github.com/sorinirimies/pi-graphnav/commit/10999ba6c36ad628f79ca925439449db87461aad))
 ## [0.3.5](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.5) — 2026-11-24
 
 
