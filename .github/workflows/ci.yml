@@ -50,14 +50,15 @@ jobs:
           retention-days: 14
           if-no-files-found: ignore
 
-  # Paths and terminals differ: run the suite where users run pi.
+  # Paths and terminals differ: run the suite where users run pi. macOS runs nightly in macos.yml
+  # (GitHub's macOS queue can hold a push for many minutes, and nothing here needs it to merge).
   test:
     name: test (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [windows-latest]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 

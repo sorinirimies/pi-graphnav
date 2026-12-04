@@ -31,7 +31,7 @@ def "test workflows: both hosts share ci, release, security, secrets and fuzz" [
 }
 
 def "test workflows: only the documented host-specific workflows exist" [] {
-    let gh = ["auto-merge.yml" "deps-update.yml" "gitea-actions.yml"]
+    let gh = ["auto-merge.yml" "deps-update.yml" "gitea-actions.yml" "macos.yml"]
     let gitea = ["mirror.yml"]
     let shared = ["ci.yml" "fuzz.yml" "release.yml" "secrets.yml" "security.yml"]
     assert equal (workflows ".github") ($shared | append $gh | sort)
