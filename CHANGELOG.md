@@ -3,6 +3,16 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.7](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.7) — 2026-12-05
+
+
+### 🐛 Fixes
+
+- Read both npm pack --json shapes in the quality gate (npm 12) ([`c78658b`](https://github.com/sorinirimies/pi-graphnav/commit/c78658b362c9524428a377a19a2bd7eec05bddbf))
+
+### 🔧 Build & CI
+
+- Run macOS nightly in macos.yml, not on every push ([`1c34782`](https://github.com/sorinirimies/pi-graphnav/commit/1c34782092370f16d01de18ca3a5b95d883135c8))
 ## [0.3.6](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.6) — 2026-12-04
 
 
