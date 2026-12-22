@@ -3,6 +3,29 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.8](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.8) — 2026-12-22
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable semver dependency ([`825c835`](https://github.com/sorinirimies/pi-graphnav/commit/825c8350b5da53c1fdb285c1902787275eca32e3))
+
+### 🔧 Build & CI
+
+- Mirror the default branch and tags to Codeberg ([`7f21aac`](https://github.com/sorinirimies/pi-graphnav/commit/7f21aac086d65e2da88a503f32123b8f30dc66ea))
+- Skip the Git LFS pre-push check when mirroring to Codeberg ([`906a56a`](https://github.com/sorinirimies/pi-graphnav/commit/906a56a93f2c71e587b37ba0724af8b60d841fe3))
+- **deps:** Bump Gitea workflow actions ([`d5028d7`](https://github.com/sorinirimies/pi-graphnav/commit/d5028d7eb7d8d61949efd04c4ea4c89ee5f70cf9))
+- Move Codeberg mirror push into a tested nu script ([`6dbec53`](https://github.com/sorinirimies/pi-graphnav/commit/6dbec534e83fd6204894b292f84658fa9b2be26b))
+- **deps:** Bump taiki-e/install-action from 2.90.11 to 2.90.17 (#9) ([`a7305b6`](https://github.com/sorinirimies/pi-graphnav/commit/a7305b6cfbb97a124c40d0a23083211f8b94d50c))
+- **deps:** Bump taiki-e/install-action from 2.90.17 to 2.90.19 (#10) ([`9b363d5`](https://github.com/sorinirimies/pi-graphnav/commit/9b363d5c5e4ef806c24b86e5bf3994e7a70c3ca5))
+- **deps:** Bump Gitea workflow actions ([`90ce3b0`](https://github.com/sorinirimies/pi-graphnav/commit/90ce3b0ab5ed7835aca2ed70a18425fb373e4239))
+- **deps:** Bump taiki-e/install-action from 2.90.19 to 2.91.3 (#11) ([`efbda04`](https://github.com/sorinirimies/pi-graphnav/commit/efbda04a95390cfda51cb0d09763c5b0fe123694))
+- **deps:** Bump Gitea workflow actions ([`8a18e1e`](https://github.com/sorinirimies/pi-graphnav/commit/8a18e1e0a91426e811aa58f5eb41efad1fa7905e))
+- **deps:** Bump actions/setup-node from 7.1.0 to 7.2.0 (#8) ([`e6508a4`](https://github.com/sorinirimies/pi-graphnav/commit/e6508a4e075e3f3adaab2f37f383ee185b1ae636))
+
+### 🧹 Chores
+
+- **license:** Dual license under MIT OR Apache-2.0 ([`8e4186d`](https://github.com/sorinirimies/pi-graphnav/commit/8e4186dd5be5307afa44e5c80df934ae9774ef0f))
 ## [0.3.7](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.7) — 2026-12-05
 
 
