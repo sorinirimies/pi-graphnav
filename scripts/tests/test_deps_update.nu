@@ -3,7 +3,7 @@
 
 use std/assert
 use runner.nu *
-use ../ci/deps_update.nu [snapshot_dir, snapshot_file, commit_message, MANIFESTS]
+use ../ci/deps_update.nu [snapshot_dir, snapshot_file, commit_message, assert_base, MANIFESTS]
 
 def "test deps_update: snapshots go to RUNNER_TEMP, else the temp dir" [] {
     assert equal (snapshot_dir "/run/tmp") "/run/tmp"
@@ -22,6 +22,15 @@ def "test deps_update: the commit subject says whether it ships" [] {
 
 def "test deps_update: only the manifest and lockfile are committed" [] {
     assert equal $MANIFESTS ["package.json" "bun.lock"]
+}
+
+def "test deps_update: reject stale or missing artifact base before replacing manifests" [] {
+    let base = "0123456789abcdef0123456789abcdef01234567"
+    let newer = "1123456789abcdef0123456789abcdef01234567"
+    assert_base $base $base
+    assert error { assert_base $base $newer }
+    assert error { assert_base "" $base }
+    assert error { assert_base "garbage" "garbage" }
 }
 
 def main [] { run-tests }

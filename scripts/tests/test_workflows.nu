@@ -65,6 +65,19 @@ def "test workflows: deps updates run the full gate before pushing" [] {
     assert ($raw | str contains "cancel-in-progress: false") "never cancels mid-push"
 }
 
+def "test workflows: nightly uses its original base and checks it before artifact overwrite" [] {
+    let wf = open (root | path join ".github" "workflows" "deps-update.yml")
+    let update = $wf.jobs.update
+    assert equal $update.steps.0.id "checkout"
+    assert equal $update.outputs.base '${{ steps.checkout.outputs.commit }}'
+    let verify = $wf.jobs.verify.steps
+    assert equal $verify.0.with.ref '${{ needs.update.outputs.base }}'
+    let release = $wf.jobs.release.steps
+    let guard = $release | enumerate | where {|x| ($x.item.run? | default "") | str contains "deps_update.nu assert-base" } | get 0.index
+    let download = $release | enumerate | where {|x| ($x.item.uses? | default "") | str starts-with "actions/download-artifact@" } | get 0.index
+    assert ($guard < $download) "check the base before downloading the stale artifact"
+}
+
 def "test workflows: a release can be cut from CI" [] {
     let wf = open (root | path join ".github" "workflows" "release.yml")
     assert equal ($wf.on.workflow_dispatch.inputs.bump.options) ["patch" "minor" "major" "current"]

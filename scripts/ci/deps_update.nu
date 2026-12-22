@@ -7,6 +7,7 @@
 #   nu scripts/ci/deps_update.nu changed                 outputs: changed, ships
 #   nu scripts/ci/deps_update.nu commit <ships>          commit package.json + bun.lock
 #   nu scripts/ci/deps_update.nu bump                    patch bump + changelog + tag; output: tag
+#   nu scripts/ci/deps_update.nu assert-base <sha>        fail if main advanced after update
 #   nu scripts/ci/deps_update.nu push [<tag>]            push main (and the tag) — fails loudly
 #   nu scripts/ci/deps_update.nu bot <name> <email>      git identity for the commits
 #
@@ -35,6 +36,19 @@ export def commit_message [ships: bool, date: string]: nothing -> string {
     } else {
         $"chore: nightly dev-tooling lockfile update ($date) \(not released\)"
     }
+}
+
+# Artifacts contain both manifest and lockfile, so downloading them over a newer
+# main would silently discard concurrent changes even if the pair still matches.
+export def assert_base [expected: string, actual: string] {
+    if not ($expected =~ '^[0-9a-f]{40}$') or $expected != $actual {
+        error make --unspanned { msg: "main advanced since the dependency update started; discard the stale artifact and retry" }
+    }
+}
+
+def "main assert-base" [expected: string] {
+    let actual = (^git rev-parse HEAD | str trim)
+    assert_base $expected $actual
 }
 
 def today [] { date now | date to-timezone UTC | format date "%Y-%m-%d" }
