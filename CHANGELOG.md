@@ -3,6 +3,12 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.9](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.9) — 2026-12-23
+
+
+### 🐛 Fixes
+
+- **ci:** Reject stale dependency update artifacts ([`ab16a60`](https://github.com/sorinirimies/pi-graphnav/commit/ab16a60fcf386f6d2e85b66b8be4b6fe8667a07d))
 ## [0.3.8](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.8) — 2026-12-22
 
 
