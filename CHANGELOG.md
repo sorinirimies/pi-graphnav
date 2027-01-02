@@ -3,6 +3,17 @@
 Generated from [Conventional Commits](https://www.conventionalcommits.org) by
 [git-cliff](https://git-cliff.org). Do not edit by hand.
 
+## [0.3.10](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.10) — 2027-01-02
+
+
+### 🐛 Fixes
+
+- **ci:** Override vulnerable transitive deps and refresh dev tooling ([`dd76729`](https://github.com/sorinirimies/pi-graphnav/commit/dd767297595d8d7f32523be90a69a343a8324303))
+
+### 🔧 Build & CI
+
+- **deps:** Bump taiki-e/install-action from 2.91.3 to 2.91.8 (#12) ([`34d4ee4`](https://github.com/sorinirimies/pi-graphnav/commit/34d4ee44b847eb34e6aea5e0fefecc4850b151fb))
+- **deps:** Bump Gitea workflow actions ([`d96db8f`](https://github.com/sorinirimies/pi-graphnav/commit/d96db8fda1a59304065841f0dea1afc9c4e90bf0))
 ## [0.3.9](https://github.com/sorinirimies/pi-graphnav/releases/tag/v0.3.9) — 2026-12-23
 
 
